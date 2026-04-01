@@ -1,0 +1,6 @@
+[submodule "MagCal_Tool_forMAVlink"]
+	path = MagCal_Tool_forMAVlink
+	url = https://github.com/Achimios/MagCal_Tool_forMAVlink
+[submodule "AkiLink-ESP"]
+	path = AkiLink-ESP
+	url = https://github.com/Achimios/AkiLink-ESP
